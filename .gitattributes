@@ -1,0 +1,17 @@
+* text=auto
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.yaml text eol=lf
+*.example text eol=lf
+*.whl binary
+robot_asr/model_metadata/** -text
+robot_asr/model_metadata/tokenizer.json -diff
+robot_asr/model_metadata/vocab.json -diff
+robot_asr/model_metadata/merges.txt -diff
+robot_asr/inference/scripts/** -text
+robot_asr/api/upstream_client/scripts/** -text
+robot_asr/api/app.py -text
+robot_asr/api/client.py -text
