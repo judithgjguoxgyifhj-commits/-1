@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-26",
+  "test_location": "local Windows packaging workstation",
+  "python": "3.12.14",
+  "packages": {
+    "fastapi": "0.165.0",
+    "starlette": "1.10.0",
+    "uvicorn": "0.54.0",
+    "requests": "2.34.2",
+    "numpy": "2.3.5",
+    "python-multipart": "0.0.34",
+    "httpx": "0.28.1"
+  },
+  "http_contract_tests": {
+    "run": 4,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "uses_mock_asr_backend": true,
+    "original_client_subprocess": true,
+    "historical_23_boundaries_and_pcm_continuity_passed": true
+  },
+  "critical_sources_match_robot_snapshot": true,
+  "new_robot_connection": false,
+  "new_robot_gpu_test": false,
+  "docker_template_executed_on_robot": false,
+  "weights_uploaded": false,
+  "scope": "robot code and configuration; reuse existing checkpoint-332",
+  "additional_pinned_api_environment": {
+    "python": "3.10.11",
+    "packages": {
+      "fastapi": "0.115.12",
+      "starlette": "0.46.2",
+      "uvicorn": "0.34.3",
+      "requests": "2.32.5",
+      "numpy": "1.26.4",
+      "python-multipart": "0.0.20",
+      "httpx": "0.28.1"
+    },
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "shell_syntax_checked": true,
+  "compose_yaml_parsed_and_bf16_settings_checked": true
+}

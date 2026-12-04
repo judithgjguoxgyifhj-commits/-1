@@ -1,0 +1,151 @@
+{
+  "format_version": 1,
+  "date": "2026-11-26",
+  "weights_included": false,
+  "files": {
+    "api/__init__.py": {
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "api/app.py": {
+      "size": 15167,
+      "sha256": "22493b9a3d5c5f1246865b763a91281f1fff54424090130f1efc2fc819b11d20"
+    },
+    "api/client.py": {
+      "size": 2549,
+      "sha256": "6f0ad80c3004e38ff9f34433240ed92e17b57fec3ec86a80b1ecc62bb4003583"
+    },
+    "api/test_api.py": {
+      "size": 7355,
+      "sha256": "eb1ec1139046054d449bbb993585f543a3d06c5681545afbf0df9ae4ce6d9faa"
+    },
+    "api/upstream_client/scripts/transcribe_recording.py": {
+      "size": 2980,
+      "sha256": "b3253c7cb61e2bc611d1f34ca560304a139e905f773c9499f81b27f601bb866c"
+    },
+    "config/model_manifest.json": {
+      "size": 1779,
+      "sha256": "67241154f91389d335dad215c8c2ec3ef3d46e53e31221ae6a0ccfd0238627db"
+    },
+    "config/robot.env.example": {
+      "size": 665,
+      "sha256": "844831490dbc7cada026f8c4b68a44c42f9210689c17a54e46d7afe048645443"
+    },
+    "deploy/compose.model.yaml": {
+      "size": 1242,
+      "sha256": "9e893744497cc9c45191a84ed06d2d6fac3835fd0b664a46ade1d852296f11ef"
+    },
+    "deploy/robot-asr-api.service.example": {
+      "size": 490,
+      "sha256": "88efdb5bf40c4e88ed100460dcd1796e5ff8c9c33935a85d15e37d0f5f9f9c1a"
+    },
+    "docs/validation.json": {
+      "size": 1243,
+      "sha256": "46958f0c40bd591a82a6b1bf10982da063bd773c36baa95a906bd78e4177b499"
+    },
+    "docs/部署与维护.md": {
+      "size": 5964,
+      "sha256": "79aae126a7e1397884676cdc6a0703d693b92acbc1c00b25019cc466cd7cfe81"
+    },
+    "docs/验证说明.md": {
+      "size": 2188,
+      "sha256": "49a8b3adb412d4b7bd76283001dee33f8f58424f1ce4a6b43f457fcbfcbe1522"
+    },
+    "inference/scripts/asr_runtime.py": {
+      "size": 3323,
+      "sha256": "a704e5955d0b20d4314bd07c9239d98ef8c809e0bff93d16797f703a3bb3f0b5"
+    },
+    "inference/scripts/serve_api.py": {
+      "size": 2258,
+      "sha256": "a127f8db8d211982a7a6fa68e65a2d7e0a114a55b1a498f14c694957e6ce8ecf"
+    },
+    "model_metadata/added_tokens.json": {
+      "size": 1566,
+      "sha256": "de40784677cbd1843cabe5fbee078c7e042cd0b62155f0810af5a13842e5722a"
+    },
+    "model_metadata/chat_template.jinja": {
+      "size": 1099,
+      "sha256": "a103579066642f0e035873f12de6046a1bbc909a7a2833732fda9fd6bc7c528d"
+    },
+    "model_metadata/chat_template.json": {
+      "size": 1161,
+      "sha256": "75a8cfca24f00de72d796fbfed6858fc9614ef3dabd8696684cc3bc03a9c58ff"
+    },
+    "model_metadata/config.json": {
+      "size": 6194,
+      "sha256": "2e74a751548b8ad7d7526d29365ad8144c345d8b412b1152d25dc6698452712f"
+    },
+    "model_metadata/generation_config.json": {
+      "size": 142,
+      "sha256": "1da527824d81e07118facff437e03f2e24a23311e3bdeb2368973fe77e5f275c"
+    },
+    "model_metadata/merges.txt": {
+      "size": 1671853,
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+    },
+    "model_metadata/preprocessor_config.json": {
+      "size": 330,
+      "sha256": "45e120a4eda2c20c5d7f2ea9354e63536bf35e27aa573fb7cdf78017b378770d"
+    },
+    "model_metadata/special_tokens_map.json": {
+      "size": 1008,
+      "sha256": "7b376c510ccf9d88bb9bbee41dfc5052122e16e0dec1124a8d8983c59259a9f3"
+    },
+    "model_metadata/tokenizer.json": {
+      "size": 11429499,
+      "sha256": "0499602714160467f2d68b910651d6216020689f1e016be87a2d0019ee3baeab"
+    },
+    "model_metadata/tokenizer_config.json": {
+      "size": 12487,
+      "sha256": "4942d005604266809309cabc9f4e9cb89ce855d59b14681fdc0e1cc62ea26c4c"
+    },
+    "model_metadata/vocab.json": {
+      "size": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "README.md": {
+      "size": 8268,
+      "sha256": "c508e796c457e19b0917ce285ce3745ada2e9d7d022939ff5b77284af7b3b8ae"
+    },
+    "requirements-api.txt": {
+      "size": 125,
+      "sha256": "f3452bfd39f8a03b5a92b8daa859cdf7697e0b8b6226df3869a9cafd1ace6c05"
+    },
+    "requirements-inference.txt": {
+      "size": 319,
+      "sha256": "065e251e3ccd5c380b727f69951fa034236fe8803a425f433b338f1c6b11a116"
+    },
+    "requirements-robot-overlay.txt": {
+      "size": 39,
+      "sha256": "b96caceeb48fb302354339b6d78e198c3683644afef142e928ab40879a967eb4"
+    },
+    "start_robot.sh": {
+      "size": 888,
+      "sha256": "20a700449af806b880dd049f140dcf5fc371cec286ceedc0884c27d4ca2cec24"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "size": 898,
+      "sha256": "e816202f052c27bc65735c57404bef8cb310b3ea21c53ec1eaef3be812d6ecd0"
+    },
+    "tools/check_package.py": {
+      "size": 1430,
+      "sha256": "c9fc98e560169bdc1525be106d66d997c3a380f878c9a65e4ab40a3e94d038d0"
+    },
+    "tools/prepare_robot.py": {
+      "size": 2028,
+      "sha256": "d51dcd88f7f6106ce7c369e29e04823a4d18ac34f53f0a969638b20f11621663"
+    },
+    "wheelhouse/accelerate-1.12.0-py3-none-any.whl": {
+      "size": 380935,
+      "sha256": "3e2091cd341423207e2f084a6654b1efcd250dc326f2a37d6dde446e07cabb11"
+    },
+    "wheelhouse/qwen_asr-0.0.6-py3-none-any.whl": {
+      "size": 141603,
+      "sha256": "b9c55a38413298f3a990a4475467399daec6e8f4172363053fc42e2166c2dfd3"
+    },
+    "wheelhouse/transformers-4.57.6-py3-none-any.whl": {
+      "size": 11993498,
+      "sha256": "4c9e9de11333ddfe5114bc872c9f370509198acf0b87a832a0ab9458e2bd0550"
+    }
+  }
+}

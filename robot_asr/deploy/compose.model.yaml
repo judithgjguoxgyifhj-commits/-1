@@ -1,0 +1,37 @@
+# Optional backend-only recreation, using the ORIGINAL robot image and venv.
+# Do not start while the existing robot service owns port 18083.
+services:
+  asr:
+    image: ${ROBOT_ASR_IMAGE:-sha256:588d6c13ae4140624074e8b4e269a97ce34701b3bf84826fffb3b285055397f6}
+    pull_policy: never
+    runtime: nvidia
+    network_mode: host
+    shm_size: 1gb
+    restart: unless-stopped
+    environment:
+      ASR_MODEL_PATH: /models/medical-model
+      ASR_RUNTIME_MODE: single_cuda_bf16
+      ASR_CPU_THREADS: '6'
+      CUDA_VISIBLE_DEVICES: '0'
+      OMP_NUM_THREADS: '6'
+      TOKENIZERS_PARALLELISM: 'false'
+      HF_HUB_OFFLINE: '1'
+      TRANSFORMERS_OFFLINE: '1'
+      PYTHONPATH: /service/sources/scripts
+    volumes:
+      - ${ROBOT_MIGRATION_ROOT:?Set ROBOT_MIGRATION_ROOT}:/migration:ro
+      - ${ROBOT_MODEL_DIR:?Set ROBOT_MODEL_DIR}:/models/medical-model:ro
+      - ../inference/scripts:/service/sources/scripts:ro
+      - ${LONG_ASR_TOKEN_FILE:?Set LONG_ASR_TOKEN_FILE}:/service/sources/.api_token:ro
+    entrypoint:
+      - /migration/original_bundle_replay_20261120/venv/bin/python
+    command:
+      - -m
+      - uvicorn
+      - serve_api:app
+      - --host
+      - 127.0.0.1
+      - --port
+      - '18083'
+      - --workers
+      - '1'
